@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 16px; font-family: Arial, sans-serif; background: #f4f6fb; color: #202533; }
+.container { max-width: 700px; margin: auto; padding: 26px; background: white; border-radius: 14px; box-shadow: 0 8px 28px #17255412; }
+.employee { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 15px 0; border-bottom: 1px solid #e6eaf0; }
+.name { font-weight: bold; }
+.status { display: inline-block; margin-left: 8px; font-size: 13px; text-transform: capitalize; color: #596579; }
+.toggle { border: 0; border-radius: 7px; padding: 9px 14px; cursor: pointer; color: white; background: #2563eb; }
+.toggle:disabled { opacity: .6; cursor: wait; }
+.error { color: #b42318; }

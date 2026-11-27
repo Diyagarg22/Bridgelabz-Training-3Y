@@ -1,0 +1,40 @@
+AJAX + JSON SERVER ASSIGNMENT (Q1-Q6)
+
+CONTENTS
+Each question has its own folder containing:
+- db.json (at least 5 sample records)
+- index.html
+- style.css
+- script.js
+- README.txt with the run command and endpoint details
+
+IMPORTANT SETUP
+1. Install Node.js if it is not already installed.
+2. Open a terminal in the question folder you want to run.
+3. Install/use the compatible JSON Server version:
+     npm install -g json-server@0.17.4
+4. Start that question's database using the port listed below.
+5. Open that folder's index.html with VS Code Live Server.
+
+PORTS
+Q1 Live Search:          3001
+Q2 Employee Status:      3002
+Q3 Task Manager:         3003
+Q4 Multi-API Dashboard:  3004
+Q5 Timetable Viewer:     3005
+Q6 User Registration:    3006
+
+Example for Q1:
+  cd Q1_Live_Search
+  json-server --watch db.json --port 3001
+
+Run only the matching db.json with each question. Do not start multiple
+questions against the same database file. You can run different questions
+simultaneously because each uses a different port.
+
+NOTES
+- Internet is required for the jQuery and Axios CDN scripts.
+- JSON Server is a development/mock API server, not a production backend.
+- Q3 uses query parameters for the selected filter.
+- Q4 handles an individual HTTP failure and also handles network errors.
+- Q2 and Q3 optimistically update the UI and roll back if the update fails.

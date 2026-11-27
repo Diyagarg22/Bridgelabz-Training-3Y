@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Read JavaScript notes",
+      "priority": "low",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Complete AJAX assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Revise HTML and CSS",
+      "priority": "medium",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Practice array questions",
+      "priority": "high",
+      "completed": true
+    },
+    {
+      "id": 5,
+      "title": "Organize project files",
+      "priority": "low",
+      "completed": false
+    }
+  ]
+}
